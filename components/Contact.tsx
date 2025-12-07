@@ -156,16 +156,16 @@ export default function Contact() {
   const mapApiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY || "";
 
   return (
-    <section id="contacto" className="py-20 bg-slate-900">
+    <section id="contacto" className="py-10 md:py-20 bg-slate-900">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
+        <div className="text-center mb-8 md:mb-12">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-3 md:mb-4 text-white">
             Cotiza tu reparación
           </h2>
-          <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+          <p className="text-base md:text-lg lg:text-xl text-gray-400 max-w-2xl mx-auto">
             Completá el formulario y te enviamos un presupuesto aproximado por WhatsApp.
           </p>
-          <p className="text-lg text-gray-500 max-w-2xl mx-auto mt-2">
+          <p className="text-sm md:text-base lg:text-lg text-gray-500 max-w-2xl mx-auto mt-2">
             El presupuesto final se confirma después de revisar tu equipo en el local.
           </p>
         </div>

@@ -30,13 +30,13 @@ const steps = [
 
 export default function HowWeWork() {
   return (
-    <section id="como-trabajamos" className="py-20 bg-slate-800">
+    <section id="como-trabajamos" className="py-10 md:py-20 bg-slate-800">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
+        <div className="text-center mb-8 md:mb-16">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-3 md:mb-4 text-white">
             Cómo trabajamos
           </h2>
-          <p className="text-xl text-gray-400 max-w-3xl mx-auto mb-2">
+          <p className="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-2">
             Queremos que sepas qué pasa con tu equipo en cada momento.
           </p>
           <p className="text-lg text-gray-500 max-w-3xl mx-auto">

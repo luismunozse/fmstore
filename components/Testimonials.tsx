@@ -59,13 +59,13 @@ export default function Testimonials() {
   };
 
   return (
-    <section id="testimonios" className="py-20 bg-gradient-to-b from-slate-800 to-slate-900">
+    <section id="testimonios" className="py-10 md:py-20 bg-gradient-to-b from-slate-800 to-slate-900">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
+        <div className="text-center mb-8 md:mb-16">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-3 md:mb-4 text-white">
             Lo que dicen nuestros clientes
           </h2>
-          <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+          <p className="text-base md:text-lg lg:text-xl text-gray-400 max-w-2xl mx-auto">
             Estas son algunas opiniones de personas que confiaron en FM Store. Podés ver más reseñas en nuestra ficha de Google.
           </p>
         </div>

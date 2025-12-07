@@ -62,16 +62,16 @@ export default function WhyChooseUs() {
   };
 
   return (
-    <section id="por-que" className="py-20 bg-gradient-to-b from-slate-900 to-slate-800">
+    <section id="por-que" className="py-10 md:py-20 bg-gradient-to-b from-slate-900 to-slate-800">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
+        <div className="text-center mb-8 md:mb-16">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-3 md:mb-4 text-white">
             Por qué elegir FM Store
           </h2>
-          <p className="text-xl text-gray-400 max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto">
             No queremos ser "uno más" cambiando pantallas.
           </p>
-          <p className="text-lg text-gray-500 max-w-3xl mx-auto mt-2">
+          <p className="text-base md:text-lg text-gray-500 max-w-3xl mx-auto mt-2">
             Nuestro objetivo es que te vayas sabiendo qué se hizo, por qué se hizo y qué podés esperar de la reparación.
           </p>
         </div>

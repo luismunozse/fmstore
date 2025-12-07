@@ -49,7 +49,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="inicio" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 md:pt-24">
+    <section id="inicio" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16 md:pt-24 pb-10 md:pb-20">
       {/* Background gradient */}
       <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900"></div>
       
@@ -61,7 +61,7 @@ export default function Hero() {
 
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center">
             {/* Columna de texto */}
             <div className="text-center lg:text-left">
               <p className="text-sm md:text-base text-primary-400 mb-4 font-medium">
